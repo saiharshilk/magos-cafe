@@ -1,0 +1,51 @@
+/* ───────────── Fonda de Barrio — design tokens ───────────── */
+:root {
+  /* Color */
+  --masa: #f6ebd9;
+  --masa-deep: #eeddc2;
+  --masa-light: #fbf5ea;
+  --ink: #221a16;
+  --ink-soft: #4a3c33;
+  --chile: #b3261e;
+  --chile-deep: #8c1c16;
+  --rosa: #e4007c;
+  --cempasuchil: #f2a900;
+  --talavera: #1f4e9c;
+  --talavera-deep: #163a76;
+  --nopal: #3a7d44;
+  --nopal-deep: #2c6234;
+  --barro: #c1663c;
+  --barro-deep: #9b4c29;
+  --carbon: #2b3a8c;
+  --paper: #fffaf0;
+  --key-light: #ffd39a;
+
+  /* Type */
+  --font-display: 'Shrikhand', 'Georgia', serif;
+  --font-serif: 'Fraunces Variable', 'Fraunces', 'Georgia', serif;
+  --font-hand: 'Caveat', 'Comic Sans MS', cursive;
+  --font-body: 'Work Sans Variable', 'Work Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  --step-display: clamp(3.5rem, 12vw, 9.5rem);
+  --step-h2: clamp(2.4rem, 6vw, 4.5rem);
+  --step-h2-sub: clamp(1rem, 2vw, 1.25rem);
+  --step-h3: clamp(1.5rem, 3vw, 2.1rem);
+  --step-body: 1.0625rem;
+  --step-small: 0.875rem;
+
+  /* Shape & depth */
+  --radius: 8px;
+  --border: 1.5px solid var(--ink);
+  --shadow-paper: 0 2px 0 rgb(34 26 22 / 0.1), 0 12px 24px -12px rgb(34 26 22 / 0.28);
+  --shadow-lift: 0 4px 0 rgb(34 26 22 / 0.1), 0 22px 30px -14px rgb(34 26 22 / 0.35);
+  --focus: 0 0 0 2px var(--ink), 0 0 0 5px var(--cempasuchil);
+
+  /* Layout */
+  --maxw: 1240px;
+  --gutter: clamp(1.25rem, 4vw, 3rem);
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-fast: 120ms;
+  --dur: 400ms;
+}
