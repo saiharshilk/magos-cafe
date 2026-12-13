@@ -13,7 +13,15 @@ A bilingual (English / Español) one-page site for **Mago's Cafe**, a Mexican br
 
 ## Lighthouse (mobile, live URL)
 
-<!--LIGHTHOUSE-->
+Measured 13 Dec 2026 against the live URL, Lighthouse mobile preset, two runs:
+
+| Category | Score | Target |
+|---|---|---|
+| Performance | **93 / 94** (LCP 1.8–1.9 s, TBT 250–280 ms, CLS 0) | ≥ 90 |
+| Accessibility | **100** | ≥ 95 |
+| Best Practices | **100** | — |
+| SEO (noindex flag **off**) | **100** | 100 |
+| SEO (live, noindex **on**) | 66. The only failing audit is "Page is blocked from indexing", which is intended while `isApprovedByOwner` is `false` | — |
 
 ---
 
